@@ -1,0 +1,7 @@
+streamlit>=1.39,<1.54
+chromadb>=0.5
+pymupdf>=1.24
+python-dotenv>=1.0
+pandas>=2.0
+reportlab>=4.0
+requests>=2.31
